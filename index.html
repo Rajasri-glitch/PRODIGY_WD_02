@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Advanced Stopwatch</title>
+
+    <link rel="stylesheet"
+          href="style.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="top-bar">
+
+            <h1>⏱Stopwatch</h1>
+
+            <button id="themeBtn">
+                🌙 Theme
+            </button>
+
+        </div>
+
+        <div class="session-info">
+
+            <p id="sessionDate">
+                Session Started
+            </p>
+
+        </div>
+
+        <div id="display">
+
+            00:00:00:000
+
+        </div>
+
+        <div class="button-group">
+
+            <button id="startBtn"
+                    class="start">
+
+                Start
+
+            </button>
+
+            <button id="pauseBtn"
+                    class="pause">
+
+                Pause
+
+            </button>
+
+            <button id="resetBtn"
+                    class="reset">
+
+                Reset
+
+            </button>
+
+            <button id="lapBtn"
+                    class="lap">
+
+                Lap
+
+            </button>
+
+            <button id="downloadBtn"
+                    class="download">
+
+                Download Laps
+
+            </button>
+
+        </div>
+
+        <div class="stats">
+
+            <div class="card">
+
+                <h3>Total Laps</h3>
+
+                <p id="lapCount">
+                    0
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Fastest Lap</h3>
+
+                <p id="fastestLap">
+                    --
+                </p>
+
+            </div>
+
+            <div class="card">
+
+                <h3>Slowest Lap</h3>
+
+                <p id="slowestLap">
+                    --
+                </p>
+
+            </div>
+
+        </div>
+
+        <div class="lap-container">
+
+            <h2>Lap History</h2>
+
+            <ul id="lapList">
+
+            </ul>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
